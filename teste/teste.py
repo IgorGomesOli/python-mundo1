@@ -1,0 +1,1 @@
+print("Olá amigos do GitHub!")
